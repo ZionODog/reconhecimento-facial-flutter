@@ -1,0 +1,39 @@
+name: face_access
+description: "Reconhecimento facial no aparelho com Flutter e TensorFlow Lite."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.2.1
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+  uuid: ^4.5.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  encrypt: ^5.0.3
+  flutter_secure_storage: ^9.2.2
+  camera: ^0.11.2+1
+  google_mlkit_face_detection: ^0.13.1
+  image: ^4.5.4
+  firebase_auth: ^6.1.2
+  tflite_flutter: ^0.12.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/models/mobilefacenet.tflite
